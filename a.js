@@ -1,1 +1,0 @@
-process.stdout.write(require('fs').readFileSync(0,'utf8').replace(/[a-z]/gi,c=>String.fromCharCode(c.charCodeAt()^32)).replace(/(\r?\n)*$/,'\n'))
